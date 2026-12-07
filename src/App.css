@@ -1,0 +1,39 @@
+.navbar {
+    background-color: #e93f3f;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.inicio {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.inicio h1 {
+    color: #333;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.inicio p {
+    color: #555;
+    margin-bottom: 35px;
+}
+
+.inicio button {
+    background-color: #e93f3f;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
